@@ -18,7 +18,7 @@ var container *dbinitiator.PostgresContainer
 // TestMain is a wrapper for the test suite. It creates a new PostgresContainer and runs the test suite.
 func TestMain(m *testing.M) {
 	ctx := context.Background()
-	c, err := dbinitiator.NewPostgresContainer(ctx, "18")
+	c, err := dbinitiator.NewPostgresContainer(ctx, "latest")
 	if err != nil {
 		fmt.Println(err)
 		os.Exit(2)
