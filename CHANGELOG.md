@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.12.3](https://github.com/cccteam/access/compare/v0.12.2...v0.12.3) (2026-12-16)
+
+
+### Features
+
+* Remediate Go stdlib, x/net and klauspost/compress vulnerabilities ([#256](https://github.com/cccteam/access/issues/256)) ([23315dd](https://github.com/cccteam/access/commit/23315dd1ce24c2db49e18fdec6b9f46189e28ccb))
+
+
+### Code Upgrade
+
+* **deps:** bump the github-actions group across 1 directory with 4 updates ([#252](https://github.com/cccteam/access/issues/252)) ([ec62f4f](https://github.com/cccteam/access/commit/ec62f4f0da3fb0c1309e1c86d3859f939dd01080))
+* **deps:** bump the go-dependencies group across 1 directory with 7 updates ([#260](https://github.com/cccteam/access/issues/260)) ([1378767](https://github.com/cccteam/access/commit/13787672580e20097ae21b7c75c2380682f4d5f4))
+
 ## [0.12.2](https://github.com/cccteam/access/compare/v0.12.1...v0.12.2) (2026-11-18)
 
 
