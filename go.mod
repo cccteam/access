@@ -3,17 +3,17 @@ module github.com/cccteam/access
 go 1.27.5
 
 require (
-	cloud.google.com/go/spanner v1.96.1
-	github.com/cccteam/ccc/accesstypes v0.7.1
-	github.com/cccteam/ccc/tracer v0.3.2
+	cloud.google.com/go/spanner v1.96.2
+	github.com/cccteam/ccc/accesstypes v0.7.2
+	github.com/cccteam/ccc/tracer v0.3.3
 	github.com/cccteam/db-initiator v0.4.6
-	github.com/cccteam/httpio v0.7.23
+	github.com/cccteam/httpio v0.7.24
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/go-playground/errors/v5 v5.4.0
 	github.com/google/go-cmp v0.7.0
-	github.com/jackc/pgx/v5 v5.12.0
+	github.com/jackc/pgx/v5 v5.13.0
 	go.uber.org/mock v0.6.0
-	google.golang.org/api v0.312.0
+	google.golang.org/api v0.317.0
 	google.golang.org/grpc v1.85.0
 )
 
@@ -31,7 +31,7 @@ require (
 	github.com/Azure/go-ansiterm v0.0.0-20261006220739-8c912ac31dd4 // indirect
 	github.com/GoogleCloudPlatform/grpc-gcp-go/grpcgcp v1.6.0 // indirect
 	github.com/Microsoft/go-winio v0.6.2 // indirect
-	github.com/cccteam/ccc v0.3.3 // indirect
+	github.com/cccteam/ccc v0.3.7 // indirect
 	github.com/cccteam/logger v0.1.31 // indirect
 	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
@@ -114,6 +114,6 @@ require (
 	golang.org/x/time v0.16.0 // indirect
 	google.golang.org/genproto v0.0.0-20261012220534-4341edf3f941 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261012220534-4341edf3f941 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261104224025-d1e00e9f33ab // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261118221215-c8830f628b3f // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
