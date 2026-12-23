@@ -10,7 +10,7 @@ permissions: {}
 
 jobs:
   release-please:
-    uses: cccteam/github-workflows/.github/workflows/release-please.yml@55b489b95381dbec83877cec4f16ae78324a7383 # v9.0.0
+    uses: cccteam/github-workflows/.github/workflows/release-please.yml@49bbc675f8f892c72cd1120140c8a17383d6ed96 # v9.2.0
     permissions:
       contents: write
       pull-requests: write
